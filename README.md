@@ -2,7 +2,7 @@
 
 An interactive research prototype for the **TIB EcoAIRE Candidate Screening Task (Ref. 44/2026)**.
 
-**Live application (GitHub Pages):** `[REPLACE WITH THE VERIFIED LIVE URL]`
+**Live application (GitHub Pages):** [Open Biotic Resistance Explorer](https://mengyue-li-nlp.github.io/biotic-resistance-explorer/)
 
 Biotic resistance is the idea that resident biological communities can limit the establishment, growth or spread of non-native species. This application explores how three freshwater aquatic plant studies formulate and investigate this hypothesis, and why different ecological settings and operational definitions can lead to different conclusions.
 
