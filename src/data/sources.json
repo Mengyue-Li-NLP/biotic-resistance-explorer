@@ -1,0 +1,1397 @@
+{
+  "$schema": "./schema.json",
+  "schema_version": "1.1",
+  "document_type": "sources",
+  "sources": [
+    {
+      "source_id": "P1-S01",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3135,
+      "section": "Abstract",
+      "locator": "Abstract, opening sentence",
+      "annotation_id": "H1",
+      "original_text": "Invasive species richness often is negatively correlated with native species richness at the small spatial scale of sampling plots, but positively correlated in larger areas."
+    },
+    {
+      "source_id": "P1-S02",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Introduction",
+      "locator": "Paragraph beginning “We examined the relationship”",
+      "annotation_id": "H2",
+      "original_text": "We also evaluated the degree to which density of native aquatic plants, separate from species richness, was related to richness of invasive plants"
+    },
+    {
+      "source_id": "P1-S03",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Introduction",
+      "locator": "Paragraph beginning “In this study, we investigated the following questions”",
+      "annotation_id": "H3",
+      "original_text": "Is the relationship between native and invasive aquatic plant species richness positive or negative at small spatial scales (in circular sampling plots with 2 m diameter) within lakes? What is the relationship when comparing native and invasive species richness among entire lakes, and when comparing across larger areas, aggregating lakes into counties? Do abiotic conditions become more variable at larger spatial scales?"
+    },
+    {
+      "source_id": "P1-S04",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3135,
+      "section": "Abstract",
+      "locator": "Abstract, study setting",
+      "annotation_id": "C1",
+      "original_text": "103 temperate lakes in Connecticut (northeastern USA)"
+    },
+    {
+      "source_id": "P1-S05",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Methods — Surveys",
+      "locator": "First paragraph, survey dates and organisms",
+      "annotation_id": "C2",
+      "original_text": "A total of 103 water bodies were surveyed for submerged and floating-leaved aquatic plants during the period from late June to late September in 2004 and 2005."
+    },
+    {
+      "source_id": "P1-S06",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Methods — Surveys",
+      "locator": "First paragraph, selection bias",
+      "annotation_id": "C3",
+      "original_text": "Lakes were selected nonrandomly, but included water bodies in all areas of the state and across the full range of sizes, development status, and environmental conditions. Lakes with state boat ramps were over-represented, and surveyed lakes were disproportionately large compared to the >3400 named ponds and lakes in Connecticut"
+    },
+    {
+      "source_id": "P1-S07",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Methods — Surveys",
+      "locator": "Paragraph beginning “Surveys were conducted from small boats”",
+      "annotation_id": "O1",
+      "original_text": "recording all species present, based on visual observation"
+    },
+    {
+      "source_id": "P1-S08",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Methods — Surveys",
+      "locator": "Transect sampling locations, 0 to 80 m",
+      "annotation_id": "O2",
+      "original_text": "10 samples on each transect."
+    },
+    {
+      "source_id": "P1-S09",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Methods — Surveys",
+      "locator": "Sampling circles and abundance scale",
+      "annotation_id": "O3",
+      "original_text": "Each sample on a transect consisted of the plants within a circle with a 2 m diameter, centered on the sampling location. Abundance of each species present in each sample was ranked on a scale of 1-5 (1 = rare, a single stem; 2 = uncommon, few stems; 3 = common; 4 = abundant; 5 = extremely abundant or dominant)."
+    },
+    {
+      "source_id": "P1-S10",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Methods — Analysis",
+      "locator": "First paragraph, Pearson correlations and three spatial scales",
+      "annotation_id": "O4",
+      "original_text": "First, we used Pearson correlation coefficients of native and invasive species richness (using the Bonferroni adjustment in determining significance) at three spatial scales: in sampling plots within lakes where invasive species were recorded in samples, in whole-lake communities, and in lakes aggregated into counties (n = 8)."
+    },
+    {
+      "source_id": "P1-S11",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Methods — Analysis",
+      "locator": "First paragraph, exclusion of empty plots",
+      "annotation_id": "O5",
+      "original_text": "we removed from the within-lake analysis all samples in which no plants were recorded"
+    },
+    {
+      "source_id": "P1-S12",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Methods — Analysis",
+      "locator": "Logistic regression paragraph, native abundance subset and ordinal score",
+      "annotation_id": "O6",
+      "original_text": "To analyze whether the abundance of native plants was related to the probability of invasives' occurrence, we included only samples where native plants occurred (n = 2980). As a conservative estimate of native abundance, each sample was assigned the value of the most abundant native species (using the 1-5 scores)."
+    },
+    {
+      "source_id": "P1-S13",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Results — Native-invasive correlation across spatial scales",
+      "locator": "First paragraph, within-lake correlations; 23 significant, 16 negative and seven positive",
+      "annotation_id": "E1",
+      "original_text": "Native and invasive species richness in samples were significantly correlated in 23 of the 60 lakes (38%) where invasives occurred in samples. Correlation was negative in 16 lakes (r = −0.19 to −0.90). Correlation was positive in seven lakes (r = 0.28-0.61)"
+    },
+    {
+      "source_id": "P1-S14",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results — Native-invasive correlation across spatial scales",
+      "locator": "First paragraph, whole-lake correlations; Fig. 2C",
+      "annotation_id": "E2",
+      "original_text": "Total richness of native species was not correlated with invasive species richness when all lakes with invasive species were included (n = 63, r = 0.006, P = 0.96; Fig. 2C)."
+    },
+    {
+      "source_id": "P1-S15",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results — Native-invasive correlation across spatial scales",
+      "locator": "Second paragraph, county correlations; Fig. 2D–E",
+      "annotation_id": "E3",
+      "original_text": "Native and invasive richness in counties were not correlated (n = 8, r = 0.51, P = 0.20; Fig. 2D), nor were mean native and invasive richness of lakes, aggregated by counties, correlated (n = 8, r = -0.48, P = 0.22, Fig. 2E)."
+    },
+    {
+      "source_id": "P1-S16",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results — Beta diversity",
+      "locator": "Paragraph beginning “Beta diversity of native and invasive plants was uncorrelated”",
+      "annotation_id": "E4",
+      "original_text": "Beta diversity of native and invasive plants was uncorrelated with variation in environmental variables, providing no evidence that species richness increased with spatial scale because of greater environmental heterogeneity in larger areas or that turnover among communities was related to this heterogeneity."
+    },
+    {
+      "source_id": "P1-S17",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results — Invasive species response to native presence, abundance",
+      "locator": "First sentences, native presence",
+      "annotation_id": "E5",
+      "original_text": "Logistic regression indicated that the probability of occurrence of five of six invasive species (Myriophyllum spicatum, M. heterophyllum, Potamogeton crispus, Cabomba caroliniana, and Glossostigma cleistanthum) commonly recorded in samples (n = 5644) was higher where native plants occurred, and there was no relationship with the sixth species, Najas minor (Table 1)."
+    },
+    {
+      "source_id": "P1-S18",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results — Invasive species response to native presence, abundance",
+      "locator": "Second part of paragraph, abundance; Fig. 3",
+      "annotation_id": "E6",
+      "original_text": "However, the probability of occurrence of three invasives (Myriophyllum heterophyllum, Najas minor, and Glossostigma cleistanthum) declined as native plants' abundance increased (n = 2980 samples). This indicates that density may provide some resistance against invasion (Fig. 3). The probability of occurrence of three other invasives (Myriophyllum spicatum, Potamogeton crispus and Cabomba caroliniana) was unaffected by native plants abundance."
+    },
+    {
+      "source_id": "P1-S19",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3140,
+      "section": "Discussion",
+      "locator": "First paragraph, summary and interpretation",
+      "annotation_id": "E7",
+      "original_text": "high density of native plants may be able to limit the spread of at least some invasive species within lakes."
+    },
+    {
+      "source_id": "P1-S20",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3142,
+      "section": "Discussion",
+      "locator": "Concluding paragraph beginning “Our results provide further evidence”",
+      "annotation_id": "E8",
+      "original_text": "negative correlation between native and invasive species richness does not occur universally, and that resistance may be limited to communities in which high density leads to competitive exclusion."
+    },
+    {
+      "source_id": "P1-S21",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Results",
+      "locator": "Opening paragraph: 87 native taxa, eight invasive species, 63 invaded lakes",
+      "annotation_id": "unmarked",
+      "original_text": "A total of 87 native aquatic plant taxa and 8 invasive species were recorded in the 103 lakes. Invasive species were recorded in samples in 60 lakes and were recorded during surveys in 3 additional lakes, so invasives occurred in a total of 63 lakes (61%)."
+    },
+    {
+      "source_id": "P1-S22",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Methods — Analysis",
+      "locator": "Right column, paragraph beginning “We calculated beta diversity”",
+      "annotation_id": "unmarked",
+      "original_text": "The results were qualitatively the same, and only those based on the multiplicative beta are reported here. We used the mean beta for each county in correlation analysis to determine if turnover, i.e., spatial variation, among lake communities was related to variability in abiotic conditions or to mean values of those conditions. Separate correlation analyses were conducted for native and invasive species, using the total species list for all lakes (n = 103 lakes for native species and n = 63 for invasives). Abiotic variables were transformed before the analyses to eliminate colinearity between means and variance, using either natural logs or a Box-Cox transformation."
+    },
+    {
+      "source_id": "P1-S23",
+      "publication_id": "capers_2007",
+      "source_type": "table",
+      "page": 3140,
+      "section": "Results",
+      "locator": "Table 1A, six species rows; transcription of selected columns (Estimate, SE, t, first P column); sample size and coding from table caption",
+      "annotation_id": "unmarked",
+      "original_text": "A) Presence or absence of native plants (n = 5644; coded 1 or 0)\nInvasive species | Estimate | SE | t | P (first P column)\nCabomba caroliniana | 1.0881 | 0.1362 | 7.9881 | <0.0001\nGlossostigma cleistanthum | 1.5118 | 0.3314 | 4.5623 | <0.0001\nMyriophyllum heterophyllum | 1.2094 | 0.1215 | 9.9515 | <0.0001\nMyriophyllum spicatum | 0.6642 | 0.0764 | 8.6920 | <0.0001\nNajas minor | 0.1465 | 0.1713 | 0.8548 | 0.3927\nPotamogeton crispus | 0.8498 | 0.2010 | 4.2275 | <0.0001"
+    },
+    {
+      "source_id": "P1-S24",
+      "publication_id": "capers_2007",
+      "source_type": "table",
+      "page": 3140,
+      "section": "Results",
+      "locator": "Table 1B, six species rows; transcription of selected columns (Estimate, SE, t, first P column); sample size and coding from table caption",
+      "annotation_id": "unmarked",
+      "original_text": "B) Density of native plants (n = 2980; coded 1-5; sites where native plants occurred)\nInvasive species | Estimate | SE | t | P (first P column)\nCabomba caroliniana | 0.0858 | 0.0628 | 1.3669 | 0.1716\nGlossostigma cleistanthum | -0.3482 | 0.1165 | -2.9891 | 0.0028\nMyriophyllum heterophyllum | -0.1797 | 0.0520 | -3.4542 | 0.0006\nMyriophyllum spicatum | -0.0082 | 0.0413 | -0.1985 | 0.8426\nNajas minor | -0.4315 | 0.0972 | -4.4417 | <0.0001\nPotamogeton crispus | -0.0913 | 0.0946 | -0.9650 | 0.3345"
+    },
+    {
+      "source_id": "P1-S25",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3135,
+      "section": "Abstract",
+      "locator": "Abstract, within-lake richness correlations: 37 uncorrelated, 16 negative, seven positive",
+      "annotation_id": "unmarked",
+      "original_text": "Native species richness at sampling locations was uncorrelated with invasive species richness in 37 of the 60 lakes where invasive plants occurred; richness was negatively correlated in 16 lakes and positively correlated in seven."
+    },
+    {
+      "source_id": "P1-S26",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3136,
+      "section": "Introduction",
+      "locator": "Paragraph beginning “We examined the relationship”; environmental heterogeneity hypothesis",
+      "annotation_id": "H2",
+      "original_text": "and we tested the hypothesis that environmental heterogeneity increases at large spatial scales, and thus can explain a shift from a negative to a positive native/invasive species richness relationship."
+    },
+    {
+      "source_id": "P1-S27",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Methods — Analysis",
+      "locator": "Logistic regression paragraph, native presence/absence subset and binary coding",
+      "annotation_id": "O6",
+      "original_text": "Finally, we used logistic regression in separate analyses to test whether the presence or density of native plants affected the probability of occurrence of invasive species in samples. In analyzing whether native species' presence was related to presence of invasives, a total of 5644 samples were combined from all lakes where invasive species were recorded in samples. Samples were assigned a value of 0 or 1, depending on whether native plants were absent or present."
+    },
+    {
+      "source_id": "P2-S01",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (1)",
+      "annotation_id": "H1-3",
+      "original_text": "invader establishment success is greatest in the absence of a native plant community (i.e., no resistance present)"
+    },
+    {
+      "source_id": "P2-S02",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (2)",
+      "annotation_id": "H1-3",
+      "original_text": "invader establishment success is lower in plant communities with greater native species richness, due to complementary and/or selection effects"
+    },
+    {
+      "source_id": "P2-S03",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (3) and following sentence",
+      "annotation_id": "H1-3",
+      "original_text": "invader establishment success would be lowest in rooted plant communities, based on the limiting similarity theory as the invader is a rooted submerged species. Interspecific competition should be strongest between functionally similar species."
+    },
+    {
+      "source_id": "P2-S04",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Introduction",
+      "locator": "Experimental aims and definition of success",
+      "annotation_id": "O1",
+      "original_text": "Here, we performed a small-scale and full factorial experiment in which we manipulated native species richness and functional group identity to explore by which mechanisms the diversity of native plant species may decrease the establishment success of aquatic invasive species. Invader establishment success was measured as colonization ability and growth, defined as biomass increase."
+    },
+    {
+      "source_id": "P2-S05",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Introduction",
+      "locator": "Model invader",
+      "annotation_id": "C1",
+      "original_text": "We used curly-leaved waterweed, Lagarosiphon major (Ridl.) Moss as our model species, which is a highly invasive submerged rooted macrophyte in freshwater submerged plant communities (Hussner, 2012)."
+    },
+    {
+      "source_id": "P2-S06",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Materials and Methods — Plant Material",
+      "locator": "Native species and nutrient acquisition groups",
+      "annotation_id": "C2",
+      "original_text": "The experimental native plant communities were established using four co-occurring submerged aquatic macrophyte species native to, and widely distributed in, Northwestern Europe. We used two rooted [Myriophyllum spicatum L. (Haloragaceae), Potamogeton perfoliatus L. (Potamogetonaceae)] and two non-rooted species [Ceratophyllum demersum L. (Ceratophylaceae), Utricularia vulgaris L. (Lentibulariaceae)]. The two distinct groups (rooted and non-rooted) are functionally and morphologically different in their nutrient acquisition strategy which follows from their growth form, with, respectively, the sediment and water column as their main nutrient source."
+    },
+    {
+      "source_id": "P2-S07",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Site, dates, duration and greenhouse settings",
+      "annotation_id": "C3",
+      "original_text": "To evaluate the effects of native community diversity on the invader establishment success of L. major, we established 72 mesocosms in a greenhouse under controlled conditions (with a set regime of 16/8 h light/dark, 16–21°C night/day) at Netherlands Institute of Ecology (NIOO-KNAW) during the summer of 2016 (July–September) in Netherlands. The experiment ran for 10 weeks including 2 weeks of establishment of the native plant community."
+    },
+    {
+      "source_id": "P2-S08",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Initial native plant density",
+      "annotation_id": "O2",
+      "original_text": "The plant density in the mesocosms was kept constant across treatments at 8 shoots per mesocosm, which is 254.78 plants m−2. Thus, mesocosms containing two species contained four individuals of each species, whereas those with four species contained two individuals of each species."
+    },
+    {
+      "source_id": "P2-S09",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Mesocosm dimensions and substrate",
+      "annotation_id": "C4",
+      "original_text": "The mesocosms consisted of 10 L white plastic buckets (32.5 cm height and 20 cm diameter) filled with a bottom layer of artificial plant pond sediment (Plant soil Moerings – Velda) (1 cm/ 200 g, organic matter content = 34.31%) with a top layer of washed sand (0.8–1.0 mm grain size; 5 cm deep, 2650 g sand per bucket, organic matter content = 0.16%)."
+    },
+    {
+      "source_id": "P2-S10",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Richness levels",
+      "annotation_id": "O3a",
+      "original_text": "We established four levels of native plant species richness, 0 (bare sediment), 1 (monocultures), 2, and 4 species (see Table 1)."
+    },
+    {
+      "source_id": "P2-S11",
+      "publication_id": "petruzzella_2018",
+      "source_type": "table",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Table 1, all treatment rows; transcribed selected columns and expanded species key",
+      "annotation_id": "O3b",
+      "original_text": "Treatment | Composition | Functional group | Species richness\n1 | Bare sediment | — | 0\n2 | M | Rooted | 1\n3 | P | Rooted | 1\n4 | C | Non-rooted | 1\n5 | U | Non-rooted | 1\n6 | M+P | Rooted | 2\n7 | C+U | Non-rooted | 2\n8 | M+C | Mixture | 2\n9 | M+U | Mixture | 2\n10 | P+C | Mixture | 2\n11 | P+U | Mixture | 2\n12 | M+P+C+U | Mixture | 4\nM = Myriophyllum spicatum; P = Potamogeton perfoliatus; C = Ceratophyllum demersum; U = Utricularia vulgaris"
+    },
+    {
+      "source_id": "P2-S12",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Group definition and replication",
+      "annotation_id": "O3c",
+      "original_text": "Our plant species represented two different functional groups: a rooted group containing only rooted submerged macrophytes and a non-rooted group containing only non-rooted ones. When both functional groups were combined in one bucket, we defined these as mixtures. Each of the 12 treatments (4 species richness levels, 3 functional group combinations) was replicated 6 times, using a block design, yielding a total of 72 mesocosms (Table 1 and Supplementary Figure 1)."
+    },
+    {
+      "source_id": "P2-S13",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Invader introduction",
+      "annotation_id": "O4a",
+      "original_text": "After the establishment of the native plant community (determined by the growth of new shoots of at least one individual of each species, which took 2 weeks), we introduced two L. major propagules per mesocosm. Each propagule consisted of a 15-cm-long shoot with apical tip, but no lateral branches, to minimize variation in the size of the initial shoot material."
+    },
+    {
+      "source_id": "P2-S14",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Experimental Design",
+      "locator": "Propagules dropped rather than planted",
+      "annotation_id": "O4b",
+      "original_text": "Invader fragments were not planted in the sediment but were dropped into the mesocosms simulating how alien species arrive in a new area where a native community is already established (Riis and Sand-Jensen, 2006)."
+    },
+    {
+      "source_id": "P2-S15",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 3,
+      "section": "Materials and Methods — Plant Harvest and Data Collection",
+      "locator": "Definition of colonization, sentence continues on p. 4",
+      "annotation_id": "O5a",
+      "original_text": "We measured invader establishment success in terms of the ability of the fragments to colonize and grow. We defined successful invader colonization as at least one fragment of the"
+    },
+    {
+      "source_id": "P2-S16",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Plant Harvest and Data Collection",
+      "locator": "Continuation of colonization definition and growth measures",
+      "annotation_id": "O5b",
+      "original_text": "invader having its roots attached in the sediment (Supplementary Figure 2). At the end of the experiment, we counted the number of mesocosms that was successfully colonized. Invader growth was defined as biomass increase (dry weight, DW). At the end of the experiment (after 8 weeks), the invader was harvested. Total root and shoot DW were determined summing values from both introduced fragments. From these values, we calculated the root:shoot ratio and relative growth rate (RGR)."
+    },
+    {
+      "source_id": "P2-S17",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Data Analyses",
+      "locator": "Colonization test, response variables and mixed models",
+      "annotation_id": "O6",
+      "original_text": "We analyzed the ability of invader fragments to colonize, defined as the invader having at least one fragment with roots attached in the sediment, using Fisher’s exact test, which is used to assess the significance of a difference between the proportions in two groups. To test the effects of the native community on the invading species, we used a mixed-modeling approach. Response variables of interest were the root DW, shoot DW, root:shoot ratio, and RGR of the invading species L. major."
+    },
+    {
+      "source_id": "P2-S18",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Data Analyses",
+      "locator": "H1 contrasts, paragraph begins in left column and continues in right",
+      "annotation_id": "O6a/O6b",
+      "original_text": "To test our first hypothesis that L. major establishment success would be greatest in absence of a native community, we used a General LMM [lme function in the R package nlme (Pinheiro et al., 2017)] to test whether all four invader response variables differed between the treatment with only bare sediment (as intercept) and each of the four monocultures. Root DW and root:shoot ratio were natural log-transformed for satisfying assumptions of normality."
+    },
+    {
+      "source_id": "P2-S19",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Data Analyses",
+      "locator": "H2 two-part root analysis; shoot biomass, RGR and native biomass models",
+      "annotation_id": "O7",
+      "original_text": "First, we analyzed whether invader root formation (presence/absence) was affected by species richness by fitting a binomial Generalized LMM [glmer function in the R package lme4 (Bates et al., 2015)] using presence or absence of roots as response variable. Second, for those mesocosms in which the invader developed roots, we subsequently analyzed possible effects of species richness on the amount of root biomass produced using the lmer function of the same package. We natural log-transformed root DW and root:shoot ratio to ensure normality of model residuals. Possible effects of species richness on normally distributed L. major shoot DW and RGR were assessed using General LMMs. To test the effects of species richness on the native community biomass, we also used a General LMM, in which species richness was a fixed factor, native community biomass the response variable and block as random factor."
+    },
+    {
+      "source_id": "P2-S20",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Data Analyses",
+      "locator": "H3 models, root-positive subset, post hoc tests",
+      "annotation_id": "O8",
+      "original_text": "We fitted four mixed models with functional group identity as fixed factor and block as random factor. For the root and root:shoot ratio data, we also analyzed following the procedure described by Fletcher et al. (2005) but we are only interested in the results of those mesocosms in which the invader developed roots. Root DW and root:shoot ratio given the presence of roots were natural log-transformed for satisfying assumptions of normality. For models with normally distributed shoot DW and RGR as response variables, we used General LMMs. We used Tukey’s post hoc test to detect pairwise differences between functional group identity treatments. We applied a Bonferroni’s correction for adjusting the significance levels to control for Type I error in a multiple testing situation."
+    },
+    {
+      "source_id": "P2-S21",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Additive Partitioning of Diversity Effects",
+      "locator": "Partition of 4-species mixture yields",
+      "annotation_id": "O9",
+      "original_text": "To determine the mechanisms of possible biodiversity effects, the net diversity effect (ΔY) in 4 species mixture treatment was partitioned into a complementarity effect and selection effect using the additive partitioning of biodiversity effects method proposed by Loreau and Hector (2001). This method compares the total mixture yield (YO) with the expected yield of the mixtures based on monoculture yields of component species (YE)."
+    },
+    {
+      "source_id": "P2-S22",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Materials and Methods — Additive Partitioning of Diversity Effects",
+      "locator": "Definitions of positive complementarity and selection",
+      "annotation_id": "unmarked",
+      "original_text": "A positive complementarity effect occurs if species yields in a mixture are on average higher than expected based on monoculture yields of component species (Loreau and Hector, 2001)."
+    },
+    {
+      "source_id": "P2-S23",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Materials and Methods — Additive Partitioning of Diversity Effects",
+      "locator": "Definition of positive selection",
+      "annotation_id": "unmarked",
+      "original_text": "A positive selection occurs if species with higher than average monoculture yields dominate the mixtures (Loreau and Hector, 2001)."
+    },
+    {
+      "source_id": "P2-S24",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Data Analyses",
+      "locator": "Fixed and random effects",
+      "annotation_id": "O6",
+      "original_text": "Fixed factors that were included in the models were (1) the presence of native communities (bare sediment and the 4 species monocultures), (2) species richness (0, 1, 2, or 4 species), or (3) functional group identity (bare sediment, non-rooted, rooted, or a mixture of non-rooted and rooted native species present). Block (the 6 replicates) was included as random factor in all models."
+    },
+    {
+      "source_id": "P2-S25",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Results",
+      "locator": "Overall colonization contrast",
+      "annotation_id": "E1",
+      "original_text": "The invading species L. major had fragments with roots attached to the sediment in only 5 out of 66 mesocosms in which native plants were present (7.6 % colonized). Whereas in the treatment with bare sediment invader fragments attached with roots to the sediment in 4 out of 6 mesocosms (66.7% colonized, which was significantly higher than when native plants were present, odds ratio = 0.045, p = 0.002)."
+    },
+    {
+      "source_id": "P2-S26",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Results",
+      "locator": "Monoculture vs bare sediment contrasts",
+      "annotation_id": "E2",
+      "original_text": "Generally, L. major formed significantly more shoot biomass in the absence of a native plant community (Table 2). Contrasts between the bare sediment treatment and monocultures of the native plants showed that L. major root biomass was significantly larger in the bare sediment treatment than in monocultures of the two rooted species M. spicatum and P. perfoliatus, but not in non-rooted C. demersum and U. vulgaris (Table 2). Similarly, we also did not find significant differences between root:shoot ratio and RGR of the invader in the bare sediment treatment and monocultures of C. demersum and U. vulgaris (Table 2), i.e., invader growth was as great in the non-rooted species treatments as in the absence of native plants. In contrast, monocultures of the rooted species M. spicatum and P. perfoliatus significantly lowered the invader’s root:shoot ratio and RGR (Table 2)."
+    },
+    {
+      "source_id": "P2-S27",
+      "publication_id": "petruzzella_2018",
+      "source_type": "table",
+      "page": 5,
+      "section": "Results",
+      "locator": "Table 2, Root DW (g)* block; transcribed all five treatment rows (species abbreviations expanded)",
+      "annotation_id": "E2a",
+      "original_text": "Root DW (g)* | Treatment | Mean ± SD, n=6 | t | p(>|t|)\nRoot DW (g)* | Bare sediment | 59.42 ± 77.3 | — | —\nRoot DW (g)* | Myriophyllum spicatum | 0.05 ± 0.1 | -3.64 | 0.001\nRoot DW (g)* | Potamogeton perfoliatus | 3.37 ± 2.5 | -3.04 | 0.006\nRoot DW (g)* | Ceratophyllum demersum | 14.37 ± 10.2 | -1.72 | 0.100\nRoot DW (g)* | Utricularia vulgaris | 87.57 ± 118.4 | -0.03 | 0.968\n* Natural log-transformed variables for satisfying assumptions of normality. Bold numbers indicate significant differences (p < 0.05)."
+    },
+    {
+      "source_id": "P2-S28",
+      "publication_id": "petruzzella_2018",
+      "source_type": "table",
+      "page": 5,
+      "section": "Results",
+      "locator": "Table 2, Shoot DW (g) block; transcribed all five treatment rows (species abbreviations expanded)",
+      "annotation_id": "E2a",
+      "original_text": "Shoot DW (g) | Treatment | Mean ± SD, n=6 | t | p(>|t|)\nShoot DW (g) | Bare sediment | 1.71 ± 0.25 | — | —\nShoot DW (g) | Myriophyllum spicatum | 0.91 ± 0.21 | -6.65 | <0.001\nShoot DW (g) | Potamogeton perfoliatus | 1.00 ± 0.16 | -5.93 | <0.001\nShoot DW (g) | Ceratophyllum demersum | 1.42 ± 0.18 | -2.38 | 0.026\nShoot DW (g) | Utricularia vulgaris | 1.44 ± 0.28 | -2.25 | 0.035\n* Natural log-transformed variables for satisfying assumptions of normality. Bold numbers indicate significant differences (p < 0.05)."
+    },
+    {
+      "source_id": "P2-S29",
+      "publication_id": "petruzzella_2018",
+      "source_type": "table",
+      "page": 5,
+      "section": "Results",
+      "locator": "Table 2, Root:shoot* block; transcribed all five treatment rows (species abbreviations expanded)",
+      "annotation_id": "E2a",
+      "original_text": "Root:shoot* | Treatment | Mean ± SD, n=6 | t | p(>|t|)\nRoot:shoot* | Bare sediment | 0.033 ± 0.039 | — | —\nRoot:shoot* | Myriophyllum spicatum | 0 ± 0 | -3.08 | 0.005\nRoot:shoot* | Potamogeton perfoliatus | 0.003 ± 0.002 | -2.38 | 0.026\nRoot:shoot* | Ceratophyllum demersum | 0.011 ± 0.01 | -1.35 | 0.189\nRoot:shoot* | Utricularia vulgaris | 0.058 ± 0.071 | 0.33 | 0.741\n* Natural log-transformed variables for satisfying assumptions of normality. Bold numbers indicate significant differences (p < 0.05)."
+    },
+    {
+      "source_id": "P2-S30",
+      "publication_id": "petruzzella_2018",
+      "source_type": "table",
+      "page": 5,
+      "section": "Results",
+      "locator": "Table 2, RGR (g g−1 DW day−1) block; transcribed all five treatment rows (species abbreviations expanded)",
+      "annotation_id": "E2a",
+      "original_text": "RGR (g g−1 DW day−1) | Treatment | Mean ± SD, n=6 | t | p(>|t|)\nRGR (g g−1 DW day−1) | Bare sediment | 0.026 ± 0.003 | — | —\nRGR (g g−1 DW day−1) | Myriophyllum spicatum | 0.014 ± 0.004 | -6.81 | <0.001\nRGR (g g−1 DW day−1) | Potamogeton perfoliatus | 0.016 ± 0.003 | -5.77 | <0.001\nRGR (g g−1 DW day−1) | Ceratophyllum demersum | 0.022 ± 0.002 | -2.08 | 0.050\nRGR (g g−1 DW day−1) | Utricularia vulgaris | 0.023 ± 0.004 | -1.60 | 0.123\n* Natural log-transformed variables for satisfying assumptions of normality. Bold numbers indicate significant differences (p < 0.05)."
+    },
+    {
+      "source_id": "P2-S31",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Results",
+      "locator": "Richness effects on invader growth",
+      "annotation_id": "E3",
+      "original_text": "With increasing species richness of the native plant community, the growth of L. major decreased. Floating L. major fragments were less likely to form roots when native species richness was higher, and when roots were formed, their biomass was lower (Figures 1A,B). With increasing native species richness shoot biomass production, root:shoot ratio (given the presence of roots) and RGR of the invader also decreased (Figures 2A–C)."
+    },
+    {
+      "source_id": "P2-S32",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 5,
+      "section": "Results",
+      "locator": "Native biomass overyielding, mechanism partition and group biomass",
+      "annotation_id": "E4",
+      "original_text": "Native species richness enhanced the biomass of the native community (Figure 3). Native biomass at the highest species richness level (4 species) was 29.2% more than the average biomass of monocultures, indicating overyielding. The positive net diversity effect was mainly caused by a selection effect (Figure 4), while the complementarity effect was slightly negative. This positive selection effect was most likely caused by the biomass production of the two rooted species, M. spicatum and P. perfoliatus. These species produced more biomass (mean ± SD, n = 12: 3.54 ± 0.43 g) than the two non-rooted C. demersum and U. vulgaris (mean ± SD, n = 12: 0.48 ± 0.52 g, Figure 3) in monocultures."
+    },
+    {
+      "source_id": "P2-S33",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 6,
+      "section": "Results",
+      "locator": "Figure 1A, transcribed printed regression equation and test statistic",
+      "annotation_id": "E5a",
+      "original_text": "Probability of root presence; x = species richness. p = 1/[1 + e^−(1.67 − 0.866x)]; χ² = 9.25; p = 0.002."
+    },
+    {
+      "source_id": "P2-S34",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 6,
+      "section": "Results",
+      "locator": "Figure 1B, transcribed printed regression equation and test statistic",
+      "annotation_id": "E5a",
+      "original_text": "Log root DW given presence (g); x = species richness. y = −0.825x − 3.72; χ² = 11.19; p < 0.001."
+    },
+    {
+      "source_id": "P2-S35",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 6,
+      "section": "Results",
+      "locator": "Figure 2A, transcribed printed regression equation and test statistic",
+      "annotation_id": "E5b",
+      "original_text": "Shoot DW (g); x = species richness. y = −0.131x + 1.38; F = 14.81; p < 0.001."
+    },
+    {
+      "source_id": "P2-S36",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 6,
+      "section": "Results",
+      "locator": "Figure 2B, transcribed printed regression equation and test statistic",
+      "annotation_id": "E5b",
+      "original_text": "Log root:shoot given presence; x = species richness. y = −0.697x − 4.15; χ² = 8.87; p = 0.002."
+    },
+    {
+      "source_id": "P2-S37",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 6,
+      "section": "Results",
+      "locator": "Figure 2C, transcribed printed regression equation and test statistic",
+      "annotation_id": "E5b",
+      "original_text": "RGR (g g−1 DW day−1); x = species richness. y = −0.001x + 0.02; F = 11.75; p = 0.001."
+    },
+    {
+      "source_id": "P2-S38",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 7,
+      "section": "Results",
+      "locator": "Figure 3, transcribed printed equation and model statistics",
+      "annotation_id": "E7a",
+      "original_text": "Native community biomass (g); x = species richness. y = 0.566x + 1.15; F = 13.01; p < 0.001."
+    },
+    {
+      "source_id": "P2-S39",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 7,
+      "section": "Results",
+      "locator": "Figure 4, caption and qualitative bar directions (no numerical estimates digitized)",
+      "annotation_id": "E7b",
+      "original_text": "Partitioning of the diversity effect on native community biomass of the highest species richness level (4 species) into a complementarity effect and a selection effect by applying the additive partitioning diversity effect method proposed by Loreau and Hector (2001)."
+    },
+    {
+      "source_id": "P2-S40",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 6,
+      "section": "Results",
+      "locator": "Functional group effects on shoot, root biomass and RGR",
+      "annotation_id": "E6a",
+      "original_text": "Compared to the bare sediment treatment, L. major shoot biomass was significantly decreased in the presence of non-rooted native plants, and even more so in the presence of rooted native plants and mixed communities (Figure 5B). The root biomass (given the presence of roots) and the RGR of the invader were most negatively influenced by rooted plants and mixtures, whereas the non-rooted plants did not significantly inhibit the invader’s root biomass and RGR compared to the bare sediment treatment (Figures 5A,D)."
+    },
+    {
+      "source_id": "P2-S41",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 6,
+      "section": "Results",
+      "locator": "Root:shoot result, sentence begins at end of left column",
+      "annotation_id": "E6a/E6b",
+      "original_text": "The root:shoot ratio of the invader was significantly lower in all treatments containing native plants, which did not depend on the functional groups present (Figure 5C)."
+    },
+    {
+      "source_id": "P2-S42",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 8,
+      "section": "Results",
+      "locator": "Figure 5A, transcribed omnibus statistic and Tukey letters; shared letters denote non-significant comparisons",
+      "annotation_id": "E10",
+      "original_text": "Log root DW given presence (g); χ² = 13.78; p = 0.003. Bare sediment | Non-rooted | Rooted | Mixture: a | ab | bc | c. Different lowercase letters indicate statistically significant differences between functional group treatments (Tukey’s post hoc test). Significance levels were determined after Bonferroni’s correction (p < 0.008)."
+    },
+    {
+      "source_id": "P2-S43",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 8,
+      "section": "Results",
+      "locator": "Figure 5B, transcribed omnibus statistic and Tukey letters; shared letters denote non-significant comparisons",
+      "annotation_id": "E10",
+      "original_text": "Shoot DW (g); F = 46.33; p < 0.001. Bare sediment | Non-rooted | Rooted | Mixture: a | b | c | c. Different lowercase letters indicate statistically significant differences between functional group treatments (Tukey’s post hoc test). Significance levels were determined after Bonferroni’s correction (p < 0.008)."
+    },
+    {
+      "source_id": "P2-S44",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 8,
+      "section": "Results",
+      "locator": "Figure 5C, transcribed omnibus statistic and Tukey letters; shared letters denote non-significant comparisons",
+      "annotation_id": "E10",
+      "original_text": "Log root:shoot given presence; χ² = 20.72; p < 0.001. Bare sediment | Non-rooted | Rooted | Mixture: a | b | b | b. Different lowercase letters indicate statistically significant differences between functional group treatments (Tukey’s post hoc test). Significance levels were determined after Bonferroni’s correction (p < 0.008)."
+    },
+    {
+      "source_id": "P2-S45",
+      "publication_id": "petruzzella_2018",
+      "source_type": "figure",
+      "page": 8,
+      "section": "Results",
+      "locator": "Figure 5D, transcribed omnibus statistic and Tukey letters; shared letters denote non-significant comparisons",
+      "annotation_id": "E10",
+      "original_text": "RGR (g g−1 DW day−1); F = 41.88; p < 0.001. Bare sediment | Non-rooted | Rooted | Mixture: a | a | b | b. Different lowercase letters indicate statistically significant differences between functional group treatments (Tukey’s post hoc test). Significance levels were determined after Bonferroni’s correction (p < 0.008)."
+    },
+    {
+      "source_id": "P2-S46",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 7,
+      "section": "Discussion",
+      "locator": "H1 caveat, mortality of U. vulgaris",
+      "annotation_id": "E8",
+      "original_text": "In particular, U. vulgaris plants started dying, which likely benefited the chance of the invader to colonize and grow."
+    },
+    {
+      "source_id": "P2-S47",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 7,
+      "section": "Discussion",
+      "locator": "Interpretation of H2 mechanism",
+      "annotation_id": "E9",
+      "original_text": "The partitioning of the biodiversity effect into these two mechanisms showed that the decrease of invader growth would not be explained by native species richness per se, but perhaps more specifically by competition between the invader and a particular native species and/or functional group which was indicated by the selection effect."
+    },
+    {
+      "source_id": "P2-S48",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 8,
+      "section": "Discussion",
+      "locator": "H3 partial support",
+      "annotation_id": "E11",
+      "original_text": "The results of L. major growth partly supported our third hypothesis. Invader shoot biomass and RGR, indeed, were the lowest both in rooted plant communities and in mixtures that were dominated by rooted plants. However, root biomass production of L. major was not consistently lower in rooted than in non-rooted native plant communities."
+    },
+    {
+      "source_id": "P2-S49",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 9,
+      "section": "Discussion",
+      "locator": "Nutrient distribution and boundary condition",
+      "annotation_id": "C5",
+      "original_text": "Our experiment was designed to have the sediment as the main nutrient source, whereas nutrients were not directly added to the water column, but could leak from the sediment into the water column. As such, our experiment represents a situation in which the water layer is transparent and relatively low in nutrients, whereas the sediment is more nutrient rich."
+    },
+    {
+      "source_id": "P2-S50",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 9,
+      "section": "Discussion",
+      "locator": "Potential sensitivity to where nutrients are available",
+      "annotation_id": "C5",
+      "original_text": "Where the nutrients are more abundant will thus likely affect which functional plant group will dominate, but may not necessarily affect the result that invader establishment is reduced in more species rich native plant communities."
+    },
+    {
+      "source_id": "P2-S51",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 9,
+      "section": "Discussion",
+      "locator": "Direct comparison to Capers et al. (2007)",
+      "annotation_id": "E12",
+      "original_text": "Similarly, whereas Elton’s (1958) hypothesis has been largely supported in experiments using pre-defined plant assemblages, conflicting results have been found in field experiments conducted at small spatial scales, which also likely result from the influence of covarying, uncontrolled environmental conditions (Capers et al., 2007)."
+    },
+    {
+      "source_id": "P2-S52",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 4,
+      "section": "Materials and Methods — Plant Harvest and Data Collection",
+      "locator": "Native harvest and dry weight",
+      "annotation_id": "unmarked",
+      "original_text": "Additionally, the native plant community biomass was harvested and sorted by species at the end of the experiment. All the harvested plants were dried to a constant mass at 60°C for at least 48 h, and weighed."
+    },
+    {
+      "source_id": "P2-S53",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 1,
+      "section": "Author affiliation",
+      "locator": "Affiliation line",
+      "annotation_id": "unmarked",
+      "original_text": "Department of Aquatic Ecology, Netherlands Institute of Ecology (NIOO-KNAW), Wageningen, Netherlands"
+    },
+    {
+      "source_id": "P2-S54",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 2,
+      "section": "Materials and Methods — Plant Material",
+      "locator": "Invader origin and growth form",
+      "annotation_id": "unmarked",
+      "original_text": "We selected the South African species L. major (Hydrocharitaceae) as invader. L. major is a rooted, submerged plant species recognized as a noxious aquatic weed (Hussner, 2012)."
+    },
+    {
+      "source_id": "P2-S55",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 9,
+      "section": "Discussion",
+      "locator": "Potential physical barrier mechanism",
+      "annotation_id": "unmarked",
+      "original_text": "their high productivity, densely growing native plants can also prevent colonization and decrease the growth of the invader by acting as a physical barrier, preventing the propagules to reach the sediment surface."
+    },
+    {
+      "source_id": "P3-S01",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (1)",
+      "annotation_id": "H1-3",
+      "original_text": "We hypothesized that invader establishment success would be (1) greatest in the absence of a native plant community, (2) lower in species-richer plant communities, (3) lowest in the presence of the phylogenetically closely related species Egeria densa."
+    },
+    {
+      "source_id": "P3-S02",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (2)",
+      "annotation_id": "H1-3",
+      "original_text": "We hypothesized that invader establishment success would be (1) greatest in the absence of a native plant community, (2) lower in species-richer plant communities, (3) lowest in the presence of the phylogenetically closely related species Egeria densa."
+    },
+    {
+      "source_id": "P3-S03",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Introduction",
+      "locator": "Numbered hypothesis (3)",
+      "annotation_id": "H1-3",
+      "original_text": "We hypothesized that invader establishment success would be (1) greatest in the absence of a native plant community, (2) lower in species-richer plant communities, (3) lowest in the presence of the phylogenetically closely related species Egeria densa."
+    },
+    {
+      "source_id": "P3-S04",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Introduction",
+      "locator": "Phylogenetic relatedness as proxy for niche overlap",
+      "annotation_id": "H0",
+      "original_text": "Phylogenetic relatedness of alien species to native species of a community has been used as a metric of niche overlap, and lead to the concept of “ecological similarity“ of species24,25. Darwin26 in On the origin of species already proposed that invaders more closely related to native species would be more ecologically similar and therefore have greater niche overlap, leading to greater competition for the same resources25–27."
+    },
+    {
+      "source_id": "P3-S05",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Scope and environmental boundary conditions",
+      "annotation_id": "C1",
+      "original_text": "It is important to highlight that our experiment mimicked natural tropical shallow lake conditions and our experimental results must be interpreted with caution. Hydrilla verticillata has heavily invaded the Upper Parana River floodplain in Brazil which it can be found, for example, in many reservoirs and dams31. Studies attributed the success of H. verticillata colonisation in that region to its ability to colonise habitats that other native plant species are not able to tolerate such as relatively deep sites (4.0–7.3 m) and sites highly disturbed by waves36,37."
+    },
+    {
+      "source_id": "P3-S06",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Methods",
+      "locator": "Experiment location, dates and duration",
+      "annotation_id": "C2",
+      "original_text": "We performed an outdoor mesocosm experiment in the northern region of the State of Rio de Janeiro at Núcleo em Ecologia e Desenvolvimento Sócio-Ambiental de Macaé (NUPEM), Federal University of Rio de Janeiro (UFRJ)- Macaé campus, Brazil (22°19′38.4″ S, 41°44'13.41″ W). The experiment ran for 10 weeks (71 days) from mid March to the end of May in 2017, during which the mean temperature in this region ranged from 22.7 °C to 23.8 °C (Instituto Brasileiro de Meteorologia, INMET)."
+    },
+    {
+      "source_id": "P3-S07",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Methods — Plant material",
+      "locator": "Model invader and native range",
+      "annotation_id": "C3",
+      "original_text": "We selected the highly invasive rooted submerged aquatic plant H. verticillata (Hydrocharitaceae) as invader. Hydrilla verticillata is native to Asia and Australia, but globally invades both tropical and temperate inland aquatic ecosystems due to its wide ecological amplitude, high growth rate, vegetative dispersal ability and low nutrient requirements for growth31,64."
+    },
+    {
+      "source_id": "P3-S08",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Methods — Plant material",
+      "locator": "Three native macrophytes, growth forms and range",
+      "annotation_id": "C4",
+      "original_text": "we established eight different native plant communities using combinations of three submerged macrophyte species: (1) the rooted submerged macrophyte Cabomba furcata Schult. & Schult. f. (Cabombaceae), (2) the rooted submerged species Egeria densa Planch. (Hydrocharitaceae), phylogenetically closely related to the invader, and (3) the non-rooted submerged species Utricularia foliosa L. (Lentibulariaceae) (Fig. 4). All three native species commonly co-occur and are widely distributed in tropical inland freshwater ecosystems of South America41."
+    },
+    {
+      "source_id": "P3-S09",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Mesocosm volume, substrate, water and water level",
+      "annotation_id": "C5",
+      "original_text": "We performed a mesocosm experiment with 48 white plastic buckets (20 L, 36.7 cm height and 26 cm diameter) filled with a bottom layer of substrate for planted aquaria (Mega fértil – Box Reef, 1 cm/400 g) with a top layer of washed sand (5 cm deep, 4 kg sand per bucket). All mesocosms were placed outdoor in a covered area at NUPEM (see Supplementary Fig. S2). We filled all mesocosms with water from Jurubatiba lagoon. Water levels in the mesocosms were maintained constant during the experiment by refilling with lagoon water once a week to compensate for evapotranspiration."
+    },
+    {
+      "source_id": "P3-S10",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Water physicochemical conditions",
+      "annotation_id": "C5",
+      "original_text": "The physical and chemical parameters of the water were measured weekly in all mesocosms and the growing conditions were found to be suitable for the plants (mean values at daytime throughout the experiment, mean ± SD, n = 528: water temperature 23.4 ± 1.6 °C, dissolved oxygen concentration 8.8 ± 1.2 mg L−1, pH 7.9 ± 0.8, n = 288: alkalinity 478.1 ± 126.7 mEq L−1, turbidity 1.8 ± 4.2 NTU)."
+    },
+    {
+      "source_id": "P3-S11",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Richness levels and randomized complete block design",
+      "annotation_id": "O3",
+      "original_text": "To test possible effects of native plant diversity and identity on the invasion potential of H. verticillata we established four levels of native plant species richness: zero species (bare sediment), one species (monocultures), and mixtures of two and three species (Table 2). The in total eight treatments were applied in a full factorial design, each replicated six times, using a randomized complete block design resulting in 48 mesocosms."
+    },
+    {
+      "source_id": "P3-S12",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Fixed initial native plant density",
+      "annotation_id": "O4",
+      "original_text": "Initial native plant density in the mesocosms was kept constant across treatments at 12 plant fragments per mesocosm, which is equivalent to 240 plants m−2 with the exception of the bare sediment treatment where the native plants were absent. Thus, mesocosms with two species contained six individuals of each species, whereas those with three species contained four individuals of each species."
+    },
+    {
+      "source_id": "P3-S13",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Propagule number, standard size and native establishment",
+      "annotation_id": "O5",
+      "original_text": "After the native plant community was allowed to establish in the mesocosms (determined by the growth of new shoots of at least one individual of each species, which took two weeks), we introduced two H. verticillata fragments per mesocosm. Each fragment consisted of a 15 cm long shoot with apical tip, but no lateral branches, to minimize variation in the size of the initial shoot material."
+    },
+    {
+      "source_id": "P3-S14",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Experimental set up",
+      "locator": "Invader introduction and initial dry weight",
+      "annotation_id": "O5",
+      "original_text": "Invader fragments were not planted in the sediment but were dropped into the mesocosms simulating how alien species arrive in a new area where a native community is already established67. To determine the introduced biomass in dry weight (DW), fifteen H. verticillata fragments were randomly selected, dried to a constant mass at 60 °C for at least 48 h, and individually weighed."
+    },
+    {
+      "source_id": "P3-S15",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 7,
+      "section": "Methods — Plant harvest and data collection",
+      "locator": "Definition of establishment, start of colonization sentence",
+      "annotation_id": "O6a",
+      "original_text": "We defined invader establishment success in terms of the ability of the fragments to colonise and grow. Hydrilla verticillata successful colonisation was defined as at least one of the"
+    },
+    {
+      "source_id": "P3-S16",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Plant harvest and data collection",
+      "locator": "Colonization definition continued, harvest time and invader dry weight",
+      "annotation_id": "O6b",
+      "original_text": "introduced fragments having its roots attached in the sediment. At the end of the experiment, i.e. eight weeks (57 days) after the introduction of the invader fragments, we censused the mesocosms to check whether they were successfully colonised or not. Hydrilla verticillata growth was defined as biomass increase (DW, g). After the census, the invader was harvested, separated in root and shoot aiming to verify biomass allocation, dried to a constant mass at 60° for at least 48 h, and weighed. We determined H. verticillata total root and total shoot DW by summing the values from both introduced fragments. From these values we calculated the root:shoot ratio and relative growth rate (RGR)."
+    },
+    {
+      "source_id": "P3-S17",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Plant harvest and data collection",
+      "locator": "Native biomass harvest",
+      "annotation_id": "O6b",
+      "original_text": "At the end of the experiment, the native plant community biomass was harvested, sorted by species, dried to a constant mass at 60° for at least 48 h, and weighed."
+    },
+    {
+      "source_id": "P3-S18",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Phylogenetic tree construction",
+      "locator": "Phylogenetic backbone and method",
+      "annotation_id": "O7",
+      "original_text": "In order to show the phylogenetic relatedness among the study species we constructed a phylogenetic tree using the updated megaphylogeny of vascular plants (PhytoPhylo) as a backbone68."
+    },
+    {
+      "source_id": "P3-S19",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Phylogenetic tree construction",
+      "locator": "R package",
+      "annotation_id": "O7",
+      "original_text": "We used S.PhyloMaker package in R developed by Qian and Jin68."
+    },
+    {
+      "source_id": "P3-S20",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 7,
+      "section": "Methods",
+      "locator": "Figure 4; caption plus topology read from figure, not estimated distances",
+      "annotation_id": "O2",
+      "original_text": "Phylogeny displaying phylogenetic relationships among the four species included in this study based on PhytoPhylo megaphylogeny. The invader species Hydrilla verticillata is represented in red. Topology (transcribed): Cabomba furcata branches first, then Utricularia foliosa; Hydrilla verticillata and Egeria densa are sister taxa among the four displayed species."
+    },
+    {
+      "source_id": "P3-S21",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Data analyses",
+      "locator": "Fisher exact test, mixed models and single species comparisons",
+      "annotation_id": "O8",
+      "original_text": "We analyzed the colonisation success of H. verticillata fragments in the experimental mesocosms by comparing the proportion of colonised mesocosms between the bare sediment and planted treatments in a Fisher’s exact test. We fitted multiple General Linear Mixed-effects Models (GLMMs) to test how four growth parameters (i.e. root DW, shoot DW, root:shoot ratio and RGR) of the invader depended on the presence of the native community, native species richness (analyzed both including and excluding the bare sediment treatment, i.e. 0 species richness level from the analysis), and the presence of the phylogenetically closely related species E. densa, using the lme function in the R package nlme69. We used Tukey’s HSD multiple comparison test to compare means of species identity effect by each single native species."
+    },
+    {
+      "source_id": "P3-S22",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Data analyses",
+      "locator": "Biomass and richness models; block, transformation",
+      "annotation_id": "O9",
+      "original_text": "In two separate GLMMs we tested the effects of total native community biomass on total final invader biomass and native species richness on native community biomass. Block (the 6 replicates) was included as random factor in all models. Normality of model residuals, homoscedasticity and the influence of possible outliers were checked by visually inspecting plots of residual versus fitted values and quantile-quantile plots of model residuals. Response variables were log-transformed when necessary."
+    },
+    {
+      "source_id": "P3-S23",
+      "publication_id": "petruzzella_2020",
+      "source_type": "table",
+      "page": 4,
+      "section": "Results",
+      "locator": "Table 2; transcribed all treatment rows and reported final native biomass mean ± SD; n=6 per treatment",
+      "annotation_id": "O1/E7",
+      "original_text": "Treatment | Code | Species | Native biomass DW (g), mean ± SD, n=6\n1 | Bare | Bare sediment | 0 ± 0\n2 | C | Cabomba furcata | 0.69 ± 0.08\n3 | E | Egeria densa | 2.86 ± 0.19\n4 | U | Utricularia foliosa | 1.67 ± 0.57\n5 | CE | Cabomba furcata + Egeria densa | 1.89 ± 0.18\n6 | CU | Cabomba furcata + Utricularia foliosa | 1.26 ± 0.24\n7 | EU | Egeria densa + Utricularia foliosa | 2.29 ± 0.60\n8 | CEU | Cabomba furcata + Egeria densa + Utricularia foliosa | 1.88 ± 0.56"
+    },
+    {
+      "source_id": "P3-S24",
+      "publication_id": "petruzzella_2020",
+      "source_type": "table",
+      "page": 2,
+      "section": "Results",
+      "locator": "Table 1, Presence of native community row; transcribed all four outcome columns and log flags",
+      "annotation_id": "E1",
+      "original_text": "Fixed effect: Presence of native community\nResponse | d.f. | t | P | Log-transformed response\nRoot DW | 41 | -4.85 | <0.001 | no\nShoot DW | 41 | -3.15 | 0.003 | no\nRoot:shoot | 41 | -3.63 | <0.001 | no\nRGR | 41 | -3.34 | 0.002 | no\nBlock is included as a random factor. Significant effects (p < 0.05) are in bold. (log) means the response variable was log-transformed."
+    },
+    {
+      "source_id": "P3-S25",
+      "publication_id": "petruzzella_2020",
+      "source_type": "table",
+      "page": 2,
+      "section": "Results",
+      "locator": "Table 1, Species richness (including bare sediment) row; transcribed all four outcome columns and log flags",
+      "annotation_id": "E1",
+      "original_text": "Fixed effect: Species richness (including bare sediment)\nResponse | d.f. | t | P | Log-transformed response\nRoot DW | 41 | -3.56 | <0.001 | no\nShoot DW | 41 | -2.31 | 0.026 | no\nRoot:shoot | 41 | -3.07 | 0.004 | no\nRGR | 41 | -2.23 | 0.031 | no\nBlock is included as a random factor. Significant effects (p < 0.05) are in bold. (log) means the response variable was log-transformed."
+    },
+    {
+      "source_id": "P3-S26",
+      "publication_id": "petruzzella_2020",
+      "source_type": "table",
+      "page": 2,
+      "section": "Results",
+      "locator": "Table 1, Species richness (excluding bare sediment) row; transcribed all four outcome columns and log flags",
+      "annotation_id": "E1",
+      "original_text": "Fixed effect: Species richness (excluding bare sediment)\nResponse | d.f. | t | P | Log-transformed response\nRoot DW | 35 | -1.40 | 0.171 | yes\nShoot DW | 35 | -0.48 | 0.633 | no\nRoot:shoot | 35 | -1.20 | 0.238 | no\nRGR | 35 | -0.22 | 0.825 | no\nBlock is included as a random factor. Significant effects (p < 0.05) are in bold. (log) means the response variable was log-transformed."
+    },
+    {
+      "source_id": "P3-S27",
+      "publication_id": "petruzzella_2020",
+      "source_type": "table",
+      "page": 2,
+      "section": "Results",
+      "locator": "Table 1, Presence of Egeria densa row; transcribed all four outcome columns and log flags",
+      "annotation_id": "E1",
+      "original_text": "Fixed effect: Presence of Egeria densa\nResponse | d.f. | t | P | Log-transformed response\nRoot DW | 41 | -2.26 | 0.029 | no\nShoot DW | 41 | -1.51 | 0.139 | no\nRoot:shoot | 41 | -1.66 | 0.105 | yes\nRGR | 41 | -1.24 | 0.221 | no\nBlock is included as a random factor. Significant effects (p < 0.05) are in bold. (log) means the response variable was log-transformed."
+    },
+    {
+      "source_id": "P3-S28",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — The presence of a native community",
+      "locator": "Colonization counts, odds ratio and test",
+      "annotation_id": "E4",
+      "original_text": "The presence of native plants did not decrease invader colonisation success, i.e. the ability of the invader having its roots attached in the sediment (Fisher’s exact test, odds ratio = 1.869, p = 0.503). Hydrilla verticillata had fragments with roots attached to the sediment in 5 out of 6 mesocosms with bare sediment (bare) (83.3% colonised), whereas 38 out of 42 planted treatments, i.e. 90.5% of the mesocosms, were successfully colonised even though a native plant community was present."
+    },
+    {
+      "source_id": "P3-S29",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — The presence of a native community",
+      "locator": "Four percentage decreases in growth",
+      "annotation_id": "E4",
+      "original_text": "However, the presence of native plants did suppress H. verticillata growth, measured as root biomass (53.5% decrease), shoot biomass (27.5% decrease), root:shoot ratio (42.7% decrease), and RGR (18.9% decrease) (Table 1)."
+    },
+    {
+      "source_id": "P3-S30",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — Effects of native community diversity and biomass on biotic resistance",
+      "locator": "Richness including vs excluding bare sediment",
+      "annotation_id": "E5",
+      "original_text": "Native species richness significantly decreased invader root and shoot biomass, root:shoot ratio and RGR (Table 1; Orange solid line - Fig. 1a–d). However, when we excluded the bare sediment treatment from our analysis there was no effect of species richness on growth of H. verticillata (Table 1; Black dashed line - Fig. 1a–d)."
+    },
+    {
+      "source_id": "P3-S31",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — Effects of native community diversity and biomass on biotic resistance",
+      "locator": "Native biomass and richness results",
+      "annotation_id": "E5",
+      "original_text": "Native community biomass affected total final invader biomass significantly negatively (Fig. 2, SE = 0.05), whereas native plant biomass was not related to native species richness (t = 0.44, P = 0.6613)."
+    },
+    {
+      "source_id": "P3-S32",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 2,
+      "section": "Results",
+      "locator": "Figure 1, panels a–d; caption and line significance (no estimated regression coefficients)",
+      "annotation_id": "E2",
+      "original_text": "Figure 1. Effect of native plant species richness on the invader Hydrilla verticillata (a) root biomass (dry weight), (b) shoot biomass (dry weight), (c) root:shoot ratio, (d) relative growth rate (RGR). The orange solid lines are based on GLMMs that include the bare sediment treatments (0 species level) in the analysis, and are all statistically significant (Table 1). Black dashed lines are without including bare sediment (0 species level) in the analyses and are all not significant (Table 1). Each dot represents a replicate."
+    },
+    {
+      "source_id": "P3-S33",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 3,
+      "section": "Results",
+      "locator": "Figure 2; transcribed printed fitted line and test statistic",
+      "annotation_id": "E3",
+      "original_text": "Total final invader biomass (g) versus native community biomass (g). y = -0.03x + 0.24; t = -4.38; P < 0.001."
+    },
+    {
+      "source_id": "P3-S34",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — Limited effect of phylogenetic closely related species",
+      "locator": "Egeria presence and monoculture contrasts",
+      "annotation_id": "E6a",
+      "original_text": "The presence of the phylogenetically most closely related species E. densa in the native community significantly reduced invader root production, but shoot biomass, root:shoot ratio and RGR were not affected (Table 1)."
+    },
+    {
+      "source_id": "P3-S35",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 3,
+      "section": "Results — Limited effect of phylogenetic closely related species",
+      "locator": "Individual monocultures, Utricularia and Egeria comparisons",
+      "annotation_id": "E6a",
+      "original_text": "Native monocultures generally reduced invader growth, but the effect of E. densa monocultures was not stronger than of monocultures of C. furcata or U. foliosa (Fig. 3a–d). Utricularia foliosa monocultures consistently decreased H. verticillata root DW, shoot DW and RGR compared to the bare sediment treatment (Fig. 3a,b,d). However, these slightly negative effects did not significantly differ from those caused by the presence of E. densa monocultures for Root DW and RGR (Fig. 3a,d)."
+    },
+    {
+      "source_id": "P3-S36",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Results",
+      "locator": "Continuation of monoculture results",
+      "annotation_id": "E6c",
+      "original_text": "Hydrilla verticillata was not affected by the presence of C. furcata at all. Root:shoot ratios of the invader were similar in all monocultures and the bare sediment treatment."
+    },
+    {
+      "source_id": "P3-S37",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 4,
+      "section": "Results",
+      "locator": "Figure 3a, transcribed Tukey grouping letters, group order Bare, C, E, U",
+      "annotation_id": "E6b",
+      "original_text": "Root DW (g); Bare | Cabomba furcata | Egeria densa | Utricularia foliosa: a | ab | bc | bc. Different lowercase letters indicate statistically significant differences among treatments (Tukey’s HSD post hoc test). Significance levels were determined after Bonferroni’s correction for multiple testing (P < 0.008). The values are means ± standard error of the mean (n = 6)."
+    },
+    {
+      "source_id": "P3-S38",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 4,
+      "section": "Results",
+      "locator": "Figure 3b, transcribed Tukey grouping letters, group order Bare, C, E, U",
+      "annotation_id": "E6b",
+      "original_text": "Shoot DW (g); Bare | Cabomba furcata | Egeria densa | Utricularia foliosa: a | a | ab | b. Different lowercase letters indicate statistically significant differences among treatments (Tukey’s HSD post hoc test). Significance levels were determined after Bonferroni’s correction for multiple testing (P < 0.008). The values are means ± standard error of the mean (n = 6)."
+    },
+    {
+      "source_id": "P3-S39",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 4,
+      "section": "Results",
+      "locator": "Figure 3c, transcribed Tukey grouping letters, group order Bare, C, E, U",
+      "annotation_id": "E6b",
+      "original_text": "Root:shoot; Bare | Cabomba furcata | Egeria densa | Utricularia foliosa: a | a | a | a. Different lowercase letters indicate statistically significant differences among treatments (Tukey’s HSD post hoc test). Significance levels were determined after Bonferroni’s correction for multiple testing (P < 0.008). The values are means ± standard error of the mean (n = 6)."
+    },
+    {
+      "source_id": "P3-S40",
+      "publication_id": "petruzzella_2020",
+      "source_type": "figure",
+      "page": 4,
+      "section": "Results",
+      "locator": "Figure 3d, transcribed Tukey grouping letters, group order Bare, C, E, U",
+      "annotation_id": "E6b",
+      "original_text": "RGR (g g−1 DW day−1); Bare | Cabomba furcata | Egeria densa | Utricularia foliosa: a | ab | bc | c. Different lowercase letters indicate statistically significant differences among treatments (Tukey’s HSD post hoc test). Significance levels were determined after Bonferroni’s correction for multiple testing (P < 0.008). The values are means ± standard error of the mean (n = 6)."
+    },
+    {
+      "source_id": "P3-S41",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Observation of adventitious roots despite native canopy",
+      "annotation_id": "E8",
+      "original_text": "Instead, they started to produce long adventitious roots, which are fine and filiform32, when they were still floating on the water surface. The roots attached to the sediment after growing in between the shoots of the native plants (see Supplementary Fig. S1)."
+    },
+    {
+      "source_id": "P3-S42",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Explicit conclusion on H1",
+      "annotation_id": "E9",
+      "original_text": "We therefore partially reject our first hypothesis that the presence of native vegetation would decrease H. verticillata colonisation, although it is supported regarding the ability of the invader to grow."
+    },
+    {
+      "source_id": "P3-S43",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Explicit interpretation of richness analyses",
+      "annotation_id": "E10",
+      "original_text": "We did not find a relationship between native species richness and invader growth, although this depended on whether we included the bare sediment treatment in the analysis, as a treatment with zero species. If we did, we found a negative relationship between native species richness and growth parameters, whereas if we excluded the bare sediment treatment there was no relationship between native species richness and invader growth. Clearly, this indicates that this pattern is driven by the density of native plants, but independent of the native community diversity."
+    },
+    {
+      "source_id": "P3-S44",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Productivity and proposed mechanism; rejection of H2",
+      "annotation_id": "E11",
+      "original_text": "An underlying mechanism of increased resistance to invader growth with increasing native species richness could be that communities with higher species richness have a higher productivity, and thus provide more resource competition through complementarity and/or sampling effects. Indeed, in our study invader growth was negatively affected by greater biomass production of native species, suggesting an underlying mechanism of increased resource competition. However, in our study, there was no relationship between native species richness and native biomass production, explaining the absence of increased resistance at higher native plant species richness. Therefore, we reject our second hypothesis."
+    },
+    {
+      "source_id": "P3-S45",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Discussion",
+      "locator": "Explicit rejection of H3",
+      "annotation_id": "E12",
+      "original_text": "We expected lower invader establishment success in the presence of the closely related species E. densa (hypothesis 3). However, our study provides little support for the prediction that closely related species will compete more strongly than more distantly related species, hence we reject our third hypothesis."
+    },
+    {
+      "source_id": "P3-S46",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Discussion",
+      "locator": "Proposed Utricularia canopy mechanism",
+      "annotation_id": "E13",
+      "original_text": "This could be related to its dense, free submerged canopy structure inhibiting the invader from reaching the nutrient-rich sediment with its fragments: it took fragments of the invader four weeks to access the sediment in the presence of U. foliosa, and only two weeks in the bare sediment and E. densa monoculture treatments."
+    },
+    {
+      "source_id": "P3-S47",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 6,
+      "section": "Discussion",
+      "locator": "Biomass more important than richness and aquatic context",
+      "annotation_id": "E14",
+      "original_text": "we found biomass to be more important for resistance to invasions than species richness per se. This is in line with the few previous studies on biotic resistance in freshwater ecosystems: even though some found a species richness effect on the invader success, most highlighted a crucial role of native species biomass for resistance20,23,45. Unlike studies conducted mostly in terrestrial systems, which often show a strong relationship between species (or functional) diversity and primary productivity, as observed in e.g. grasslands55, forests56 and a variety of other systems57, our experimental results showed that native productivity was not driven by native diversity."
+    },
+    {
+      "source_id": "P3-S48",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Comparison with temperate study reference 20",
+      "annotation_id": "E8",
+      "original_text": "The proposed mechanism was that the presence of native plants should directly reduce resource availability for the invader in terms of nutrients or space, as observed for species in temperate systems20. However, the presence of the native community did not affect H. verticillata colonisation success (almost 90% of all mesocosms were colonised), despite that the native plants formed dense canopies in our experiment resulting from the uptake of available nutrients. We observed that invader fragments did not need to sink towards the sediment to attach their roots, as observed in other species of the family Hydrocharitaceae20."
+    },
+    {
+      "source_id": "P3-S49",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "References",
+      "locator": "Reference 20 identifies Petruzzella et al. (2018)",
+      "annotation_id": "unmarked",
+      "original_text": "Petruzzella, A., Manschot, J., van Leeuwen, C. H. A., Grutters, B. M. C. & Bakker, E. S. Mechanisms of invasion resistance of aquatic plant communities. Front. Plant Sci. 9 (2018)."
+    },
+    {
+      "source_id": "P3-S50",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 5,
+      "section": "Discussion",
+      "locator": "Cites Capers et al. as reference 46 in density/biomass literature",
+      "annotation_id": "E11",
+      "original_text": "Some studies have acknowledged the potential that the densities and biomass of native plants may be more important for providing invasion resistance than native species richness per se in freshwater ecosystems20,23,34,45–49."
+    },
+    {
+      "source_id": "P3-S51",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 9,
+      "section": "References",
+      "locator": "Reference 46 identifies Capers et al. (2007)",
+      "annotation_id": "unmarked",
+      "original_text": "Capers, R. S., Selsky, R., Bugbee, G. J. & White, J. C. Aquatic plant community invasibility and scale-dependent patterns in native and invasive species richness. Ecology 88, 3135–3143 (2007)."
+    },
+    {
+      "source_id": "P3-S52",
+      "publication_id": "petruzzella_2020",
+      "source_type": "text",
+      "page": 8,
+      "section": "Methods — Plant harvest and data collection",
+      "locator": "RGR displayed equation and variable definitions; transcribed equation",
+      "annotation_id": "O6b",
+      "original_text": "RGR = (ln Wf − ln Wi) / tdays; where Wf = final DW, Wi = initial DW and tdays = time in days."
+    },
+    {
+      "source_id": "P1-S28",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3137,
+      "section": "Results",
+      "locator": "Pooled plot-level correlation, continued on next page",
+      "annotation_id": "Added during audit; not marked in earlier PDF",
+      "original_text": "When all samples were combined for the 60 lakes, significant positive correlation in species richness was detected (n = 5644 samples, r = 0.19, P < 0.0001)"
+    },
+    {
+      "source_id": "P1-S29",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results",
+      "locator": "Figure 2A; empty-plot influence and invader-only sensitivity analysis",
+      "annotation_id": "Added during audit; not marked in earlier PDF",
+      "original_text": "samples in which no plants were recorded. The relationship disappeared when the analysis was limited to locations where invasives were recorded (n = 1654 samples, r = 0.02, P = 0.40; Fig. 2A)."
+    },
+    {
+      "source_id": "P1-S30",
+      "publication_id": "capers_2007",
+      "source_type": "text",
+      "page": 3138,
+      "section": "Results",
+      "locator": "Figure 2B; mean plot richness per lake",
+      "annotation_id": "Added during audit; not marked in earlier PDF",
+      "original_text": "Mean richness of native and invasive plants in samples were not correlated (r = 0.010, P = 0.45, Fig. 2B)."
+    },
+    {
+      "source_id": "P2-S56",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 7,
+      "section": "Discussion",
+      "locator": "Explicit conclusion on H2",
+      "annotation_id": "Added during audit; not marked in earlier PDF",
+      "original_text": "The decrease in L. major growth observed with an increase of native species richness supports our second hypothesis."
+    },
+    {
+      "source_id": "P2-S57",
+      "publication_id": "petruzzella_2018",
+      "source_type": "text",
+      "page": 7,
+      "section": "Discussion",
+      "locator": "First hypothesis; colonization in bare sediment",
+      "annotation_id": "Added during audit; not marked in earlier PDF",
+      "original_text": "In line with our first hypothesis, the highest colonization rate of L. major fragments in bare sediment indicates that the ability of the invader to colonize was highest in the absence of biotic resistance."
+    }
+  ]
+}

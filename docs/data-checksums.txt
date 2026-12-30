@@ -1,0 +1,3 @@
+10ca51c98d7d2674b97b30d41c288a1f70ab934ac5b66b924c2d93d4dba8a157  src/data/schema.json
+2b9ebd78f7c59620a09aeed450a8db5aaf94a2279d43d6d8c9f8e8784fb6c187  src/data/publications.json
+38d4f6de2ad391c04b9da4ba27a43ade4bff3518b035a6bcefb127da444dd4e6  src/data/sources.json

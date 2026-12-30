@@ -1,0 +1,12 @@
+{
+  "source": "Hi Knowledge Biotic Resistance Hypothesis export (user-supplied freshwater-filtered export.csv, December 2026)",
+  "network_url": "https://hi-knowledge.org/",
+  "rows": 20,
+  "distinct_dois": 19,
+  "verdict_counts": {"Supported": 8, "Questioned": 8, "Undecided": 4},
+  "selected_doi_matches": {
+    "10.1890/06-1911.1": ["Questioned"],
+    "10.3389/fpls.2018.00134": [],
+    "10.1038/s41598-020-62660-1": []
+  }
+}

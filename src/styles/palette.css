@@ -1,0 +1,84 @@
+/* V5: neutral paper-like surfaces. Color identifies a section, a study or a verdict. */
+:root {
+  color: #292e30;
+  background: #f7f6f2;
+  --text: #292e30;
+  --text-muted: #60686c;
+  --border: #deddd7;
+  --background: #f7f6f2;
+  --line: #deddd7;
+  --secondary: #60686c;
+  --shadow: 0 3px 14px #2c333307;
+}
+.hypothesis-hero,.detail-header,.insight-strip{background:#efede5;border-color:#ded9cc;color:var(--text)}
+.hero-content h1,.page-heading h1,.detail-header h1,.section-heading h2,.research-page h2,.research-page h3,.study-card-content h3,.finding-card h3{color:var(--text)}
+.section-eyebrow,.hero-content p,.hero-stat span,.publication-title,.finding-card p{color:var(--text-muted)}
+.hero-statistics{border-color:#d5cfc0}
+.study-card,.finding-card{border-color:var(--line)}
+.study-tags span,.meta-line span,.hoce-panel .meta-line span{background:#efefeb;color:#545b5e}
+.study-image{background:#eeede7;color:#7a8181}
+.finding-card{background:white}
+.finding-card:nth-child(1){border-top:3px solid #7696be}
+.finding-card:nth-child(2){border-top:3px solid #9a8ab7}
+.finding-card:nth-child(3){border-top:3px solid #c1a05f}
+.hoce-overview strong{color:var(--text)}
+.hoce-overview p,.app-footer{color:var(--text-muted)}
+.hypothesis-select label,.filter-panel label,.compare-controls label{color:var(--text)}
+select,input{border-color:#d2d3cf;color:var(--text)}
+.secondary-button,.icon-button{border-color:#d2d3cf;color:var(--text)}
+.secondary-button:hover,.icon-button:hover{background:#efefeb}
+.hoce-h{--section-ink:#616241;--section-tint:#eeeee3;--section-border:#a6a67c}
+.hoce-o{--section-ink:#315573;--section-tint:#edf1f7;--section-border:#8da7c3}
+.hoce-c{--section-ink:#735724;--section-tint:#f5eddb;--section-border:#d1b16e}
+.hoce-e{--section-ink:#555271;--section-tint:#efedf5;--section-border:#a59bc4}
+.hoce-panel .hoce-heading h2{color:var(--section-ink)}
+.hoce-panel .hypothesis-statement{color:var(--text);background:var(--section-tint);border-left-color:var(--section-border)}
+.field-cards>div{background:#f8f8f6;border-color:#e1e1dc}
+.field-cards>div>dt,.nested-data dt,.data-fields dt{color:#60676a}
+.field-cards>div>dd,.nested-data dd{color:var(--text)}
+.nested-data>div,.structured-item{border-color:#e1e1dc}
+.variable-group.predictor{--variable-ink:#625172;--variable-bg:#f0edf5;--variable-line:#d0c5de}
+.variable-card p,.measurement-card p,.variable-concept{color:var(--text-muted)}
+.variable-card h4{color:var(--variable-ink)}
+.method-section>h3,.test-block>summary{color:#315573}
+.analysis-subset h3{color:#725c2d}
+.evidence-card{border-left-color:#deded9;border-right-color:#deded9;border-bottom-color:#deded9;box-shadow:0 3px 10px #242a2d08}
+.evidence-body h3,.evidence-facts dd{color:var(--text)}
+.evidence-publication span,.evidence-facts>div{background:#f5f5f2;color:#555c60;border-color:#e5e5e0}
+.evidence-path,.evidence-path>span,.evidence-facts dt{color:var(--text-muted)}
+.record-details{border-color:#deded9}
+.record-details>summary{color:#46525b}
+.record-details[open]>summary{background:#f2f3f4;border-bottom-color:#deded9}
+.evidence-source-footer,.hoce-panel>.source-area,.test-block>.source-area{background:#f6f6f3;border-color:#e1e1dc}
+.source-heading,.source-chip-text small,.source-panel small,.source-head{color:var(--text-muted)}
+.source-heading>span{background:#e8e8e4}
+.source-chip{color:#394b56;border-color:#d4d7d6}
+.source-chip:hover,.source-chip.selected{background:#ecf0f3;border-color:#9caebb}
+.source-panel{background:#f4f5f6;border-color:#dce1e4;border-left-color:#8ba3b4}
+.comparison-table th:first-child,.comparison-table tbody th{background:#f0efea;color:var(--text)}
+.comparison-table th,.comparison-table td{border-color:#e2e1dc}
+.comparison-table tbody tr:nth-child(even) td{background:#faf9f7}
+.comparison-table small,.analysis-item p,.analysis-conclusion p,.network-detail p,.network-test-list{color:var(--text-muted)}
+.comparison-table td .count-chips{border-color:#e1e1dc}
+.not-tested{color:#60686c;background:#f3f3f0;border-color:#cececa}
+.analysis-item,.analysis-conclusion{background:#f6f6f3;border-color:#e2e1dc}
+.analysis-tag.measurement{background:#eee9f5;color:#61517e}
+.bar-track{background:#eeede8}
+.segmented{border-color:#d6d6d0}
+.segmented button:not(.active){color:var(--text)}
+.network-scroll{background:radial-gradient(#deded8 1px,transparent 1px) 0 0/19px 19px;border-color:#e1e1dc}
+.graph-node:not(.root){color:var(--text);border-color:#c7c9c8}
+.graph-node.dimension{background:#e9edf0;border-color:#bac5cd}
+.legend-dimension{background:#bac5cd}
+.layered-canvas .graph-node:not(.root) small,.graph-breadcrumb{color:var(--text-muted)}
+.graph-breadcrumb button{background:#f1f0eb;color:var(--text)}
+.network-detail h3{color:var(--paper-ink)}
+/* Inactive filter buttons retain their category colors; a ring and check mark show selection. */
+.count-filters{gap:8px;align-items:center}
+.direction-filter{border:1px solid transparent;min-height:34px;padding:7px 12px;transition:box-shadow .15s,filter .15s;cursor:pointer}
+.direction-filter:hover{filter:brightness(.96);box-shadow:0 0 0 1px currentColor}
+.direction-filter.active{border-color:currentColor;box-shadow:0 0 0 2px currentColor;position:relative}
+.direction-filter:focus-visible{outline:2px solid #344d63;outline-offset:4px}
+.clear-direction{border:0;background:transparent;color:#4c5961;text-decoration:underline;text-underline-offset:3px;font-size:12px;padding:8px;min-height:34px}
+.filter-results{margin-block:12px 0;color:var(--text-muted);font-size:13px;font-weight:600}
+.empty-evidence{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#f6f6f3;border:1px dashed #d2d3cf;padding:18px;border-radius:8px;color:var(--text-muted);font-size:14px}

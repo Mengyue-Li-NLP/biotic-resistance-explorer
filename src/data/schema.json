@@ -1,0 +1,1119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EcoAIRE HOCE Data Schema v1.1",
+  "description": "Schema for the publications.json and sources.json files of the freshwater Biotic Resistance Hypothesis evidence explorer.",
+  "$comment": "Validate each data document separately. Cross-file reference resolution, ID uniqueness and parent-prefix consistency require application-level checks; schema validation cannot establish scientific correctness.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/publicationsDocument"
+    },
+    {
+      "$ref": "#/$defs/sourcesDocument"
+    }
+  ],
+  "$defs": {
+    "publicationId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable, human-readable publication key, e.g. capers_2007.",
+      "pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)+$"
+    },
+    "publicationCode": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short code, e.g. P1; used as the prefix for child identifiers.",
+      "pattern": "^P[1-9][0-9]*$"
+    },
+    "sourceRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^P[1-9][0-9]*-S[0-9]{2,}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "IDs of source records in sources.json. Each reference must resolve to a source from the same publication."
+    },
+    "variable": {
+      "type": "object",
+      "description": "Variables preserve distinctions between abstract concepts and actual measurements.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Study-specific variable name."
+        },
+        "concept": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Normalized cross-publication concept, e.g. native_species_richness."
+        },
+        "definition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "What was measured or manipulated."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Unit as reported; null when unknown or not applicable."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "measurement_scale": {
+          "type": "string",
+          "enum": [
+            "binary",
+            "ordinal",
+            "count",
+            "continuous",
+            "categorical",
+            "other",
+            "unspecified"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "concept"
+      ],
+      "additionalProperties": false
+    },
+    "measurementMethod": {
+      "type": "object",
+      "properties": {
+        "variable": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Name of the variable in the test."
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Measurement procedure or operational definition."
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "variable",
+        "method"
+      ],
+      "additionalProperties": false
+    },
+    "treatment": {
+      "type": "object",
+      "properties": {
+        "factor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "levels": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "factor",
+        "levels"
+      ],
+      "additionalProperties": false
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "country": {
+          "type": "string",
+          "minLength": 1
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "site": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "country"
+      ],
+      "additionalProperties": false
+    },
+    "period": {
+      "type": "object",
+      "properties": {
+        "start_year": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "end_year": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Retain the reported dates or duration without inventing exact dates."
+        }
+      },
+      "required": [
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "sampleSize": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "count",
+        "unit"
+      ],
+      "additionalProperties": false
+    },
+    "species": {
+      "type": "object",
+      "properties": {
+        "scientific_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functional_group": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "scientific_name"
+      ],
+      "additionalProperties": false
+    },
+    "context": {
+      "type": "object",
+      "description": "C: shared publication-level ecological and experimental context. Species lists need not be exhaustive; explain scope in notes or sources.",
+      "properties": {
+        "ecosystem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "habitat": {
+          "type": "string",
+          "minLength": 1
+        },
+        "climate_zone": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "temperate",
+                "tropical",
+                "subtropical",
+                "other"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "location": {
+          "$ref": "#/$defs/location"
+        },
+        "study_period": {
+          "$ref": "#/$defs/period"
+        },
+        "study_environment": {
+          "type": "string",
+          "enum": [
+            "natural_field",
+            "greenhouse",
+            "outdoor_mesocosm",
+            "other"
+          ]
+        },
+        "spatial_scales": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "sample_size": {
+          "$ref": "#/$defs/sampleSize"
+        },
+        "native_species": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/species"
+          }
+        },
+        "invasive_species": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/species"
+          }
+        },
+        "environmental_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "required": [
+        "ecosystem",
+        "habitat",
+        "climate_zone",
+        "location",
+        "study_period",
+        "study_environment",
+        "spatial_scales",
+        "sample_size",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "statistic": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Named effect estimate or statistic (e.g. Pearson r, odds ratio, percent change)."
+        },
+        "value": {
+          "type": "number"
+        },
+        "operator": {
+          "type": "string",
+          "enum": [
+            "=",
+            "<",
+            "<=",
+            ">",
+            ">=",
+            "approximately"
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specify comparison, group or measurement basis."
+        }
+      },
+      "required": [
+        "name",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "statisticalResults": {
+      "type": "object",
+      "description": "Use only values reported by the publication. A p-value bound such as p < 0.001 requires p_value=0.001 and p_value_operator='<'.",
+      "properties": {
+        "p_value": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p_value_operator": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "=",
+                "<",
+                "<=",
+                ">",
+                ">=",
+                "approximately"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sample_size": {
+          "$ref": "#/$defs/sampleSize"
+        },
+        "statistics": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/statistic"
+          }
+        },
+        "reported_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Retain statistical qualification or a result not representable by a single numeric estimate."
+        }
+      },
+      "required": [],
+      "additionalProperties": false,
+      "dependentRequired": {
+        "p_value_operator": [
+          "p_value"
+        ]
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "p_value"
+            ],
+            "properties": {
+              "p_value": {
+                "type": "number"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "p_value_operator"
+            ],
+            "properties": {
+              "p_value_operator": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "p_value"
+            ],
+            "properties": {
+              "p_value": {
+                "type": "null"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "p_value_operator": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ],
+      "minProperties": 1
+    },
+    "evidence": {
+      "type": "object",
+      "description": "E: a specific finding connected to the parent test and hypothesis. Split outcomes or comparisons when they differ.",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^P[1-9][0-9]*-E[0-9]{2,}$"
+        },
+        "outcome_variable": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Study-specific measured outcome."
+        },
+        "observed_relationship": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "negative",
+                "positive",
+                "mixed",
+                "no_clear_pattern",
+                "other"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "statistical_results": {
+          "$ref": "#/$defs/statisticalResults"
+        },
+        "significance": {
+          "anyOf": [
+            {
+              "type": "boolean",
+              "description": "True or false when statistical significance is reported; null if unavailable or not applicable."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_direction": {
+          "type": "string",
+          "enum": [
+            "supporting",
+            "contradicting",
+            "neutral"
+          ],
+          "description": "Interpretation relative to the specific hypothesis; non-significant findings are not automatically contrary evidence."
+        },
+        "finding_summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Plain-language summary of the reported finding, separate from interpretation."
+        },
+        "authors_interpretation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Authors' interpretation, distinguished from the statistical result."
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        },
+        "evidence_type": {
+          "enum": [
+            "direct",
+            "conditional",
+            "mechanistic"
+          ],
+          "description": "Direct outcome evidence, qualified comparison/sensitivity analysis, or indirect mechanism evidence. Classification is a curated interpretation."
+        },
+        "interpretation_note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "evidence_id",
+        "outcome_variable",
+        "observed_relationship",
+        "significance",
+        "evidence_direction",
+        "finding_summary",
+        "source_refs",
+        "evidence_type"
+      ],
+      "additionalProperties": false
+    },
+    "operationalization": {
+      "type": "object",
+      "description": "O: how an abstract hypothesis is tested; independent variables include observational explanatory variables, not necessarily manipulated factors.",
+      "properties": {
+        "study_design": {
+          "type": "string",
+          "enum": [
+            "observational_study",
+            "controlled_experiment",
+            "other"
+          ]
+        },
+        "independent_variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable"
+          },
+          "minItems": 1
+        },
+        "dependent_variables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/variable"
+          },
+          "minItems": 1
+        },
+        "measurement_methods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/measurementMethod"
+          },
+          "minItems": 1
+        },
+        "treatments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/treatment"
+          }
+        },
+        "sampling_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "controlled_variables": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "statistical_methods": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "analysis_subset": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Subset, comparison group or inclusion/exclusion conditions used in this test."
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "required": [
+        "study_design",
+        "independent_variables",
+        "dependent_variables",
+        "measurement_methods",
+        "sampling_unit",
+        "statistical_methods",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "test": {
+      "type": "object",
+      "properties": {
+        "test_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^P[1-9][0-9]*-T[0-9]{2,}$"
+        },
+        "operationalization": {
+          "$ref": "#/$defs/operationalization"
+        },
+        "context_overrides": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Test-specific contextual conditions in addition to the publication context."
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "test_id",
+        "operationalization",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "hypothesis": {
+      "type": "object",
+      "description": "H: the study's concrete hypothesis or research question.",
+      "properties": {
+        "hypothesis_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^P[1-9][0-9]*-H[0-9]{2,}$"
+        },
+        "hypothesis_statement": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Faithful formulation or explicitly labeled reconstruction of the study's hypothesis."
+        },
+        "hypothesis_dimension": {
+          "type": "string",
+          "enum": [
+            "native_community_presence",
+            "native_species_richness",
+            "native_density_biomass",
+            "ecological_similarity",
+            "spatial_scale",
+            "environmental_heterogeneity",
+            "other"
+          ]
+        },
+        "explanatory_variable": {
+          "type": "string",
+          "minLength": 1
+        },
+        "response_concept": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_relationship": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "negative",
+                "positive",
+                "conditional",
+                "unspecified"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "proposed_mechanisms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "formulation_type": {
+          "type": "string",
+          "enum": [
+            "explicit_hypothesis",
+            "research_question",
+            "inferred_hypothesis"
+          ]
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/test"
+          },
+          "minItems": 1
+        },
+        "assessment": {
+          "$ref": "#/$defs/assessment"
+        }
+      },
+      "required": [
+        "hypothesis_id",
+        "hypothesis_statement",
+        "hypothesis_dimension",
+        "explanatory_variable",
+        "response_concept",
+        "expected_relationship",
+        "formulation_type",
+        "source_refs",
+        "tests",
+        "assessment"
+      ],
+      "additionalProperties": false
+    },
+    "publicationRelation": {
+      "type": "object",
+      "properties": {
+        "publication_id": {
+          "$ref": "#/$defs/publicationId"
+        },
+        "relation_type": {
+          "type": "string",
+          "enum": [
+            "cites",
+            "compares_with",
+            "extends"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "required": [
+        "publication_id",
+        "relation_type",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "publication": {
+      "type": "object",
+      "properties": {
+        "publication_id": {
+          "$ref": "#/$defs/publicationId"
+        },
+        "publication_code": {
+          "$ref": "#/$defs/publicationCode"
+        },
+        "short_citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "journal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doi": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^10\\.[0-9]{4,9}/\\S+$"
+        },
+        "related_publications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publicationRelation"
+          }
+        },
+        "context": {
+          "$ref": "#/$defs/context"
+        },
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hypothesis"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "publication_id",
+        "publication_code",
+        "short_citation",
+        "title",
+        "authors",
+        "year",
+        "journal",
+        "doi",
+        "context",
+        "hypotheses"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "description": "Source records use printed publication page numbers, not PDF viewer page positions.",
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^P[1-9][0-9]*-S[0-9]{2,}$"
+        },
+        "publication_id": {
+          "$ref": "#/$defs/publicationId"
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "text",
+            "figure",
+            "table"
+          ]
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Precise locator, e.g. Results, paragraph 2; Table 1, row 3; Figure 1A."
+        },
+        "original_text": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Optional short verbatim excerpt. For figure/table entries, the locator may be sufficient."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "annotation_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Existing PDF annotation identifier, or explicit audit-added locator if the excerpt was not marked in the prior PDF."
+        }
+      },
+      "required": [
+        "source_id",
+        "publication_id",
+        "source_type",
+        "page",
+        "locator",
+        "annotation_id"
+      ],
+      "additionalProperties": false
+    },
+    "targetHypothesis": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "const": "Biotic Resistance Hypothesis"
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Working definition and scope of the selected hypothesis."
+        }
+      },
+      "required": [
+        "name",
+        "definition"
+      ],
+      "additionalProperties": false
+    },
+    "publicationsDocument": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional relative reference to schema.json."
+        },
+        "schema_version": {
+          "const": "1.1"
+        },
+        "document_type": {
+          "const": "publications"
+        },
+        "target_hypothesis": {
+          "$ref": "#/$defs/targetHypothesis"
+        },
+        "publications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/publication"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "document_type",
+        "target_hypothesis",
+        "publications"
+      ],
+      "additionalProperties": false
+    },
+    "sourcesDocument": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional relative reference to schema.json."
+        },
+        "schema_version": {
+          "const": "1.1"
+        },
+        "document_type": {
+          "const": "sources"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "document_type",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "verdict": {
+          "enum": [
+            "supported",
+            "partially_supported",
+            "mixed",
+            "not_supported",
+            "contradicted",
+            "association_observed"
+          ]
+        },
+        "origin": {
+          "enum": [
+            "authors_conclusion",
+            "analyst_synthesis"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_refs": {
+          "$ref": "#/$defs/sourceRefs"
+        }
+      },
+      "required": [
+        "verdict",
+        "origin",
+        "summary",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

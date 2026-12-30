@@ -1,0 +1,261 @@
+
+.overview-page {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* Hypothesis hero */
+
+.hypothesis-hero {
+  background: #e4efdf;
+  border: 1px solid #d5e3d0;
+  border-radius: 18px;
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 40px;
+  align-items: center;
+}
+
+.section-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  color: #52745f;
+}
+
+.hero-content h1 {
+  font-size: clamp(32px, 4vw, 42px);
+  letter-spacing: -1.5px;
+  line-height: 1.15;
+  color: #194437;
+  margin: 14px 0 18px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #455e4d;
+  max-width: 760px;
+  margin: 0;
+}
+
+.hero-content .hero-description {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.hero-statistics {
+  border-left: 1px solid #b9cbb5;
+  padding: 12px 0 12px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.hero-stat strong {
+  font-size: 34px;
+  color: #194437;
+}
+
+.hero-stat span {
+  font-size: 14px;
+  color: #52705d;
+}
+
+/* Section headings */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #203d31;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #286348;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+/* Study cards */
+
+.study-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.study-card {
+  background: white;
+  border: 1px solid #dce5dc;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.study-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(25, 68, 55, 0.09);
+}
+
+.study-image {
+  height: 170px;
+  background: #e2ebe0;
+  color: #74967f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.study-card-content {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.study-card-content h3 {
+  font-size: 20px;
+  color: #194437;
+  margin: 0 0 12px;
+}
+
+.publication-title {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #53615a;
+  margin: 0 0 18px;
+}
+
+.study-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.study-tags span {
+  background: #f0f3f0;
+  border-radius: 5px;
+  padding: 5px 9px;
+  color: #526459;
+  font-size: 12px;
+}
+
+.study-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  color: #194437;
+}
+
+.evidence-badge {
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+.evidence-badge.supported {
+  background: #e0f0df;
+  color: #28643a;
+}
+
+.evidence-badge.mixed {
+  background: #fbeddc;
+  color: #98612c;
+}
+
+/* Key findings */
+
+.findings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.finding-card {
+  background: #f3f7f1;
+  border: 1px solid #e0e8dd;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.finding-card h3 {
+  font-size: 16px;
+  color: #194437;
+  margin: 0 0 10px;
+}
+
+.finding-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #526459;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .hypothesis-hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-statistics {
+    border-left: none;
+    border-top: 1px solid #b9cbb5;
+    padding: 20px 0 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .study-grid,
+  .findings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.study-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.study-image {
+  overflow: hidden;
+}
+
+.study-card:hover .study-image img {
+  transform: scale(1.04);
+}
